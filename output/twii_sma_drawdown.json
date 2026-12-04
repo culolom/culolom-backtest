@@ -4,7 +4,7 @@
     "market": "TAIEX",
     "symbol": "^TWII",
     "data_start": "1998-04-30",
-    "data_end": "2026-12-02",
+    "data_end": "2026-12-04",
     "sma_days": 200,
     "peak_lookback_days": 252,
     "event_definition": "收盤價由200SMA上方跌到下方，直到首次收盤站回200SMA為一個事件",
@@ -15,13 +15,13 @@
     "version": "2.0.2"
   },
   "current_market": {
-    "date": "2026-12-02",
-    "close": 41252.01,
-    "sma200": 41831.15,
-    "distance_from_sma200_pct": -1.38,
+    "date": "2026-12-04",
+    "close": 40963.46,
+    "sma200": 41927.08,
+    "distance_from_sma200_pct": -2.3,
     "peak_252_date": "2026-10-06",
     "peak_252_close": 49822.55,
-    "drawdown_from_252d_peak_pct": -17.2,
+    "drawdown_from_252d_peak_pct": -17.78,
     "below_sma200": true,
     "eligible_for_bear_market_plan": true,
     "triggered_drawdown_levels": [
@@ -30,14 +30,14 @@
     "current_trigger_level_pct": 10
   },
   "summary": {
-    "total_events": 109,
-    "average_drawdown_from_cross_pct": -3.88,
-    "median_drawdown_from_cross_pct": -0.29,
+    "total_events": 110,
+    "average_drawdown_from_cross_pct": -3.84,
+    "median_drawdown_from_cross_pct": -0.26,
     "deepest_drawdown_from_cross_pct": -59.6,
-    "average_drawdown_from_peak_pct": -14.77,
-    "median_drawdown_from_peak_pct": -12.74,
+    "average_drawdown_from_peak_pct": -14.8,
+    "median_drawdown_from_peak_pct": -12.85,
     "deepest_drawdown_from_peak_pct": -66.22,
-    "average_days_below_sma": 19.97,
+    "average_days_below_sma": 19.8,
     "median_days_below_sma": 3.0
   },
   "threshold_probability": {
@@ -45,54 +45,54 @@
       {
         "threshold_pct": -10,
         "count": 14,
-        "probability_pct": 12.84
+        "probability_pct": 12.73
       },
       {
         "threshold_pct": -20,
         "count": 7,
-        "probability_pct": 6.42
+        "probability_pct": 6.36
       },
       {
         "threshold_pct": -30,
         "count": 2,
-        "probability_pct": 1.83
+        "probability_pct": 1.82
       },
       {
         "threshold_pct": -40,
         "count": 2,
-        "probability_pct": 1.83
+        "probability_pct": 1.82
       },
       {
         "threshold_pct": -50,
         "count": 2,
-        "probability_pct": 1.83
+        "probability_pct": 1.82
       }
     ],
     "from_252d_peak": [
       {
         "threshold_pct": -10,
-        "count": 64,
-        "probability_pct": 58.72
+        "count": 65,
+        "probability_pct": 59.09
       },
       {
         "threshold_pct": -20,
         "count": 21,
-        "probability_pct": 19.27
+        "probability_pct": 19.09
       },
       {
         "threshold_pct": -30,
         "count": 7,
-        "probability_pct": 6.42
+        "probability_pct": 6.36
       },
       {
         "threshold_pct": -40,
         "count": 4,
-        "probability_pct": 3.67
+        "probability_pct": 3.64
       },
       {
         "threshold_pct": -50,
         "count": 2,
-        "probability_pct": 1.83
+        "probability_pct": 1.82
       }
     ]
   },
@@ -208,8 +208,8 @@
     {
       "strategy_id": "conservative",
       "name": "保守版",
-      "average_cash_used": 89908.26,
-      "average_cash_used_pct": 17.98,
+      "average_cash_used": 90000.0,
+      "average_cash_used_pct": 18.0,
       "events_using_all_cash": 2,
       "event_results": [
         {
@@ -865,14 +865,20 @@
           "drawdown_from_peak_pct": -27.68,
           "cash_used": 200000,
           "cash_remaining": 300000
+        },
+        {
+          "event_id": 110,
+          "drawdown_from_peak_pct": -17.78,
+          "cash_used": 100000,
+          "cash_remaining": 400000
         }
       ]
     },
     {
       "strategy_id": "cumulative",
       "name": "累積版",
-      "average_cash_used": 65596.33,
-      "average_cash_used_pct": 13.12,
+      "average_cash_used": 65454.55,
+      "average_cash_used_pct": 13.09,
       "events_using_all_cash": 4,
       "event_results": [
         {
@@ -1528,14 +1534,20 @@
           "drawdown_from_peak_pct": -27.68,
           "cash_used": 150000,
           "cash_remaining": 350000
+        },
+        {
+          "event_id": 110,
+          "drawdown_from_peak_pct": -17.78,
+          "cash_used": 50000,
+          "cash_remaining": 450000
         }
       ]
     },
     {
       "strategy_id": "martingale",
       "name": "馬丁版",
-      "average_cash_used": 66972.48,
-      "average_cash_used_pct": 13.39,
+      "average_cash_used": 66818.18,
+      "average_cash_used_pct": 13.36,
       "events_using_all_cash": 4,
       "event_results": [
         {
@@ -2191,6 +2203,12 @@
           "drawdown_from_peak_pct": -27.68,
           "cash_used": 150000,
           "cash_remaining": 350000
+        },
+        {
+          "event_id": 110,
+          "drawdown_from_peak_pct": -17.78,
+          "cash_used": 50000,
+          "cash_remaining": 450000
         }
       ]
     }
@@ -3937,6 +3955,22 @@
       "drawdown_from_cross": -0.12199755193570305,
       "drawdown_from_peak": -0.2767674778293244,
       "days_below_sma": 13,
+      "recovery_date": "2026-12-03",
+      "recovered": true
+    },
+    {
+      "event_id": 110,
+      "cross_below_date": "2026-12-04",
+      "cross_below_close": 40963.4609375,
+      "cross_below_sma200": 41927.082734375,
+      "distance_from_sma_at_cross": -0.02298327796808408,
+      "peak_date": "2026-10-06",
+      "peak_close": 49822.55078125,
+      "lowest_date": "2026-12-04",
+      "lowest_close": 40963.4609375,
+      "drawdown_from_cross": 0.0,
+      "drawdown_from_peak": -0.17781285190809604,
+      "days_below_sma": 1,
       "recovery_date": null,
       "recovered": false
     }
