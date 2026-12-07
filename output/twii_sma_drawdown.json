@@ -4,7 +4,7 @@
     "market": "TAIEX",
     "symbol": "^TWII",
     "data_start": "1998-04-30",
-    "data_end": "2026-12-04",
+    "data_end": "2026-12-07",
     "sma_days": 200,
     "peak_lookback_days": 252,
     "event_definition": "收盤價由200SMA上方跌到下方，直到首次收盤站回200SMA為一個事件",
@@ -15,29 +15,30 @@
     "version": "2.0.2"
   },
   "current_market": {
-    "date": "2026-12-04",
-    "close": 40963.46,
-    "sma200": 41927.08,
-    "distance_from_sma200_pct": -2.3,
+    "date": "2026-12-07",
+    "close": 39397.82,
+    "sma200": 41962.62,
+    "distance_from_sma200_pct": -6.11,
     "peak_252_date": "2026-10-06",
     "peak_252_close": 49822.55,
-    "drawdown_from_252d_peak_pct": -17.78,
+    "drawdown_from_252d_peak_pct": -20.92,
     "below_sma200": true,
     "eligible_for_bear_market_plan": true,
     "triggered_drawdown_levels": [
-      10
+      10,
+      20
     ],
-    "current_trigger_level_pct": 10
+    "current_trigger_level_pct": 20
   },
   "summary": {
     "total_events": 110,
-    "average_drawdown_from_cross_pct": -3.84,
-    "median_drawdown_from_cross_pct": -0.26,
+    "average_drawdown_from_cross_pct": -3.87,
+    "median_drawdown_from_cross_pct": -0.29,
     "deepest_drawdown_from_cross_pct": -59.6,
-    "average_drawdown_from_peak_pct": -14.8,
+    "average_drawdown_from_peak_pct": -14.83,
     "median_drawdown_from_peak_pct": -12.85,
     "deepest_drawdown_from_peak_pct": -66.22,
-    "average_days_below_sma": 19.8,
+    "average_days_below_sma": 19.81,
     "median_days_below_sma": 3.0
   },
   "threshold_probability": {
@@ -76,8 +77,8 @@
       },
       {
         "threshold_pct": -20,
-        "count": 21,
-        "probability_pct": 19.09
+        "count": 22,
+        "probability_pct": 20.0
       },
       {
         "threshold_pct": -30,
@@ -208,8 +209,8 @@
     {
       "strategy_id": "conservative",
       "name": "保守版",
-      "average_cash_used": 90000.0,
-      "average_cash_used_pct": 18.0,
+      "average_cash_used": 90909.09,
+      "average_cash_used_pct": 18.18,
       "events_using_all_cash": 2,
       "event_results": [
         {
@@ -868,17 +869,17 @@
         },
         {
           "event_id": 110,
-          "drawdown_from_peak_pct": -17.78,
-          "cash_used": 100000,
-          "cash_remaining": 400000
+          "drawdown_from_peak_pct": -20.92,
+          "cash_used": 200000,
+          "cash_remaining": 300000
         }
       ]
     },
     {
       "strategy_id": "cumulative",
       "name": "累積版",
-      "average_cash_used": 65454.55,
-      "average_cash_used_pct": 13.09,
+      "average_cash_used": 66363.64,
+      "average_cash_used_pct": 13.27,
       "events_using_all_cash": 4,
       "event_results": [
         {
@@ -1537,17 +1538,17 @@
         },
         {
           "event_id": 110,
-          "drawdown_from_peak_pct": -17.78,
-          "cash_used": 50000,
-          "cash_remaining": 450000
+          "drawdown_from_peak_pct": -20.92,
+          "cash_used": 150000,
+          "cash_remaining": 350000
         }
       ]
     },
     {
       "strategy_id": "martingale",
       "name": "馬丁版",
-      "average_cash_used": 66818.18,
-      "average_cash_used_pct": 13.36,
+      "average_cash_used": 67727.27,
+      "average_cash_used_pct": 13.55,
       "events_using_all_cash": 4,
       "event_results": [
         {
@@ -2206,9 +2207,9 @@
         },
         {
           "event_id": 110,
-          "drawdown_from_peak_pct": -17.78,
-          "cash_used": 50000,
-          "cash_remaining": 450000
+          "drawdown_from_peak_pct": -20.92,
+          "cash_used": 150000,
+          "cash_remaining": 350000
         }
       ]
     }
@@ -3966,11 +3967,11 @@
       "distance_from_sma_at_cross": -0.02298327796808408,
       "peak_date": "2026-10-06",
       "peak_close": 49822.55078125,
-      "lowest_date": "2026-12-04",
-      "lowest_close": 40963.4609375,
-      "drawdown_from_cross": 0.0,
-      "drawdown_from_peak": -0.17781285190809604,
-      "days_below_sma": 1,
+      "lowest_date": "2026-12-07",
+      "lowest_close": 39397.8203125,
+      "drawdown_from_cross": -0.03822041861620962,
+      "drawdown_from_peak": -0.20923718888903609,
+      "days_below_sma": 2,
       "recovery_date": null,
       "recovered": false
     }
