@@ -4,7 +4,7 @@
     "market": "TAIEX",
     "symbol": "^TWII",
     "data_start": "1998-04-30",
-    "data_end": "2026-12-08",
+    "data_end": "2026-12-09",
     "sma_days": 200,
     "peak_lookback_days": 252,
     "event_definition": "收盤價由200SMA上方跌到下方，直到首次收盤站回200SMA為一個事件",
@@ -15,13 +15,13 @@
     "version": "2.0.2"
   },
   "current_market": {
-    "date": "2026-12-08",
-    "close": 38976.81,
-    "sma200": 41995.94,
-    "distance_from_sma200_pct": -7.19,
+    "date": "2026-12-09",
+    "close": 38633.29,
+    "sma200": 42030.19,
+    "distance_from_sma200_pct": -8.08,
     "peak_252_date": "2026-10-06",
     "peak_252_close": 49822.55,
-    "drawdown_from_252d_peak_pct": -21.77,
+    "drawdown_from_252d_peak_pct": -22.46,
     "below_sma200": true,
     "eligible_for_bear_market_plan": true,
     "triggered_drawdown_levels": [
@@ -38,7 +38,7 @@
     "average_drawdown_from_peak_pct": -14.84,
     "median_drawdown_from_peak_pct": -12.85,
     "deepest_drawdown_from_peak_pct": -66.22,
-    "average_days_below_sma": 19.82,
+    "average_days_below_sma": 19.83,
     "median_days_below_sma": 3.0
   },
   "threshold_probability": {
@@ -869,7 +869,7 @@
         },
         {
           "event_id": 110,
-          "drawdown_from_peak_pct": -21.95,
+          "drawdown_from_peak_pct": -22.46,
           "cash_used": 200000,
           "cash_remaining": 300000
         }
@@ -1538,7 +1538,7 @@
         },
         {
           "event_id": 110,
-          "drawdown_from_peak_pct": -21.95,
+          "drawdown_from_peak_pct": -22.46,
           "cash_used": 150000,
           "cash_remaining": 350000
         }
@@ -2207,7 +2207,7 @@
         },
         {
           "event_id": 110,
-          "drawdown_from_peak_pct": -21.95,
+          "drawdown_from_peak_pct": -22.46,
           "cash_used": 150000,
           "cash_remaining": 350000
         }
@@ -3967,11 +3967,11 @@
       "distance_from_sma_at_cross": -0.02298327796808408,
       "peak_date": "2026-10-06",
       "peak_close": 49822.55078125,
-      "lowest_date": "2026-12-07",
-      "lowest_close": 38886.28125,
-      "drawdown_from_cross": -0.050708110104984994,
-      "drawdown_from_peak": -0.21950440834044382,
-      "days_below_sma": 3,
+      "lowest_date": "2026-12-09",
+      "lowest_close": 38633.2890625,
+      "drawdown_from_cross": -0.056884155334317565,
+      "drawdown_from_peak": -0.22458227335403547,
+      "days_below_sma": 4,
       "recovery_date": null,
       "recovered": false
     }
