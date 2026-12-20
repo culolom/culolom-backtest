@@ -4,7 +4,7 @@
     "market": "TAIEX",
     "symbol": "^TWII",
     "data_start": "1998-04-30",
-    "data_end": "2026-12-17",
+    "data_end": "2026-12-18",
     "sma_days": 200,
     "peak_lookback_days": 252,
     "event_definition": "收盤價由200SMA上方跌到下方，直到首次收盤站回200SMA為一個事件",
@@ -15,13 +15,13 @@
     "version": "2.0.2"
   },
   "current_market": {
-    "date": "2026-12-17",
-    "close": 38267.23,
-    "sma200": 42135.13,
-    "distance_from_sma200_pct": -9.18,
+    "date": "2026-12-18",
+    "close": 38437.38,
+    "sma200": 42150.25,
+    "distance_from_sma200_pct": -8.81,
     "peak_252_date": "2026-10-06",
     "peak_252_close": 49822.55,
-    "drawdown_from_252d_peak_pct": -23.19,
+    "drawdown_from_252d_peak_pct": -22.85,
     "below_sma200": true,
     "eligible_for_bear_market_plan": true,
     "triggered_drawdown_levels": [
@@ -38,7 +38,7 @@
     "average_drawdown_from_peak_pct": -14.89,
     "median_drawdown_from_peak_pct": -12.85,
     "deepest_drawdown_from_peak_pct": -66.22,
-    "average_days_below_sma": 19.88,
+    "average_days_below_sma": 19.89,
     "median_days_below_sma": 3.0
   },
   "threshold_probability": {
@@ -3971,7 +3971,7 @@
       "lowest_close": 36102.05859375,
       "drawdown_from_cross": -0.11867655301800017,
       "drawdown_from_peak": -0.2753871885793433,
-      "days_below_sma": 10,
+      "days_below_sma": 11,
       "recovery_date": null,
       "recovered": false
     }
