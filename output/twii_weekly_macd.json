@@ -5,9 +5,9 @@
     "source_file": "data/^TWII.csv",
     "price_type": "price_index",
     "includes_dividends": false,
-    "generated_at": "2026-12-22T17:37:26+00:00",
+    "generated_at": "2026-12-23T17:28:33+00:00",
     "data_start_date": "1997-07-02",
-    "data_end_date": "2026-12-22",
+    "data_end_date": "2026-12-23",
     "daily_row_count": 7223,
     "weekly_row_count": 1517,
     "macd_parameters": {
@@ -39,30 +39,30 @@
   "performance": {
     "buy_and_hold": {
       "start_date": "1998-02-27",
-      "end_date": "2026-12-22",
-      "years": 28.8159,
-      "total_return_pct": 327.080395,
-      "cagr_pct": 5.167277,
+      "end_date": "2026-12-23",
+      "years": 28.8186,
+      "total_return_pct": 311.732863,
+      "cagr_pct": 5.033305,
       "max_drawdown_pct": -66.220424,
-      "annual_volatility_pct": 21.785943,
-      "sharpe_ratio": 0.346744,
-      "sortino_ratio": 0.555097,
-      "calmar_ratio": 0.078031,
+      "annual_volatility_pct": 21.7998,
+      "sharpe_ratio": 0.340678,
+      "sortino_ratio": 0.545029,
+      "calmar_ratio": 0.076008,
       "exposure_pct": 100.0,
       "positive_days": 3710,
       "negative_days": 3353
     },
     "weekly_macd": {
       "start_date": "1998-02-27",
-      "end_date": "2026-12-22",
-      "years": 28.8159,
+      "end_date": "2026-12-23",
+      "years": 28.8186,
       "total_return_pct": 267.024447,
-      "cagr_pct": 4.615651,
+      "cagr_pct": 4.615202,
       "max_drawdown_pct": -48.994376,
       "annual_volatility_pct": 13.767162,
       "sharpe_ratio": 0.405819,
       "sortino_ratio": 0.60377,
-      "calmar_ratio": 0.094208,
+      "calmar_ratio": 0.094199,
       "exposure_pct": 50.587236,
       "positive_days": 1914,
       "negative_days": 1658
@@ -81385,12 +81385,12 @@
       "macd_drawdown": -0.110843
     },
     {
-      "date": "2026-12-22",
-      "Close": 39302.148438,
+      "date": "2026-12-23",
+      "Close": 37889.789062,
       "position_for_return": 0.0,
-      "buy_hold_equity": 4.270804,
+      "buy_hold_equity": 4.117329,
       "macd_equity": 3.670244,
-      "buy_hold_drawdown": -0.211157,
+      "buy_hold_drawdown": -0.239505,
       "macd_drawdown": -0.110843
     }
   ]
