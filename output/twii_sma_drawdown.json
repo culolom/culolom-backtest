@@ -4,7 +4,7 @@
     "market": "TAIEX",
     "symbol": "^TWII",
     "data_start": "1998-04-30",
-    "data_end": "2026-12-24",
+    "data_end": "2026-12-23",
     "sma_days": 200,
     "peak_lookback_days": 252,
     "event_definition": "收盤價由200SMA上方跌到下方，直到首次收盤站回200SMA為一個事件",
@@ -15,13 +15,13 @@
     "version": "2.0.2"
   },
   "current_market": {
-    "date": "2026-12-24",
-    "close": 37984.49,
-    "sma200": 42219.87,
-    "distance_from_sma200_pct": -10.03,
+    "date": "2026-12-23",
+    "close": 37271.13,
+    "sma200": 42216.31,
+    "distance_from_sma200_pct": -11.71,
     "peak_252_date": "2026-10-06",
     "peak_252_close": 49822.55,
-    "drawdown_from_252d_peak_pct": -23.76,
+    "drawdown_from_252d_peak_pct": -25.19,
     "below_sma200": true,
     "eligible_for_bear_market_plan": true,
     "triggered_drawdown_levels": [
